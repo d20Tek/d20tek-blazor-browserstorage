@@ -41,6 +41,7 @@
     <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
     <PackageReference Include="Microsoft.Extensions.Options" />
     <PackageReference Include="bunit" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" Condition="'$(TargetFramework)' == 'net10.0'" />
     <InternalsVisibleTo Include="D20Tek.Blazor.BrowserStorage.Tests" />
   </ItemGroup>
 
